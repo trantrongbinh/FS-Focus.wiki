@@ -4,8 +4,8 @@
 -----------------------------
 ### Punish X (1X = 10,000 VND):
 * TranTrongBinh : 0X
-* DamMinhTien   : 0X
-* MaiVanToan    : 0X
+* DamMinhTien   : 2X
+* MaiVanToan    : 1X
 
 -----------------------------
 ### Tiến độ:
