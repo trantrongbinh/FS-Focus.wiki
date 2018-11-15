@@ -3,9 +3,9 @@
 ### Fund: *$.
 -----------------------------
 ### Punish X (1X = 10,000 VND):
-* TranTrongBinh : 6X
+* TranTrongBinh : 7X
 * DamMinhTien   : 0X
-* MaiVanToan    : 6X
+* MaiVanToan    : 8X
 
 -----------------------------
 ### Tiến độ:
