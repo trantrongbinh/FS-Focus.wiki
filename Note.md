@@ -9,4 +9,4 @@
 
 -----------------------------
 ### Tiến độ:
-- Chậm tiến độ 3 tuần chưa gồm unit test.
+- Chậm tiến độ 1 tháng 2 tuần chưa gồm unit test.
